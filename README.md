@@ -17,4 +17,4 @@
 3. Убедитесь, что у вас установлен мод **Harmony**, запустите игру и включите мод в **Диспетчере содержимого → Модификации**.
 
 ## Ссылки
-- [Страница мода в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=ТВОЙ_НОВЫЙ_ID)
+- [Страница мода в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854916209).
