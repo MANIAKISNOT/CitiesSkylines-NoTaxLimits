@@ -1,2 +1,20 @@
-# CitiesSkylines-NoTaxLimits
-Cities: Skylines mod that raises tax sliders up to 50% and removes high-tax complaints.
+# No Tax Limits (Up to 50%) — Cities: Skylines Mod
+
+Мод для **Cities: Skylines**, который поднимает максимальный порог налогов до **50%** и отключает жалобы жителей и бизнеса на высокие налоги (`TaxesTooHigh`), сохраняя полноценный сбор налогов в бюджет.
+
+## Возможности
+- Повышает максимальную ставку на ползунках налогов до **50%**.
+- Убирает уведомления и штрафы за высокие налоги для жилых, коммерческих, промышленных и офисных зданий.
+- Не занижает реальные налоговые поступления в бюджет города.
+
+## Требования
+- **Harmony** (например, *Harmony 2.2.2-0 (Mod Dependency)*).
+
+## Установка вручную (без Steam Workshop)
+1. Скачайте актуальный архив `NoTaxLimits_v1.0.zip` в разделе **[Releases](../../releases)**.
+2. Распакуйте папку `NoTaxLimits` в директорию локальных модов игры:
+   - Windows: `%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\`
+3. Убедитесь, что у вас установлен мод **Harmony**, запустите игру и включите мод в **Диспетчере содержимого → Модификации**.
+
+## Ссылки
+- [Страница мода в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=ТВОЙ_НОВЫЙ_ID)
