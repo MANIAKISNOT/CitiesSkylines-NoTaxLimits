@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Reflection;
 using ColossalFramework.UI;
 using ICities;
@@ -164,6 +164,7 @@ namespace NoTaxLimits
                     typeof(ResidentialBuildingAI),
                     typeof(CommercialBuildingAI),
                     typeof(IndustrialBuildingAI),
+                    typeof(IndustrialExtractorAI),
                     typeof(OfficeBuildingAI)
                 };
 
@@ -207,7 +208,7 @@ namespace NoTaxLimits
             buildingData.m_taxProblemTimer = 0;
             buildingData.m_problems = Notification.RemoveProblems(
                 buildingData.m_problems,
-                Notification.Problem1.TaxesTooHigh | Notification.Problem1.MajorProblem);
+                Notification.Problem1.TaxesTooHigh);
         }
     }
 }
